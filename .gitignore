@@ -1,0 +1,46 @@
+# Android / Gradle
+*.iml
+.gradle/
+build/
+local.properties
+.cxx/
+captures/
+.externalNativeBuild/
+
+# IDE
+.idea/
+*.swp
+*~
+
+# Signing — never in a public repository
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+signing.properties
+
+# ATAK SDK: distributed by TAK.gov, not redistributable. Point the build at a
+# local copy rather than vendoring it.
+atak-sdk/
+*.apk
+*.aab
+
+# Map data: large, regenerable from a dated OSM extract by the pipeline script.
+# Commit the script and the extract date, never the artefacts.
+data/extracts/
+data/graph/
+data/tiles/
+*.osm.pbf
+*.osm.bz2
+
+# Operational data must never be committed. Kept here as a second line of
+# defence behind the rule in README.md and CLAUDE.md.
+**/field-notes/
+**/operational/
+*.secret
+
+# OS
+.DS_Store
+Thumbs.db
