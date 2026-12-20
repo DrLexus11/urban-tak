@@ -23,6 +23,15 @@ Built for Istanbul earthquake response. The requirements come from that; the
 software should be useful anywhere the streets are dense and the network is
 down.
 
+Built by [Imperium Softworks](https://imperiumsoftworks.com), which builds
+communications for the moments when the normal ones fail. A 2016 study put the
+chance of an M>7.3 earthquake affecting Istanbul within 30 years at about 47%
+([Murru et al., 2016](https://pubs.usgs.gov/publication/70174292)). This plugin
+is part of our work to tie search and rescue teams, medical staff and
+coordinators together when that happens. See also our
+[hardware](https://imperiumsoftworks.com/hardware/) and
+[kurumlar için (Turkish)](https://imperiumsoftworks.com/tr/kurumlar).
+
 ## Status
 
 **Early.** The repository is being scaffolded. The routing engine is not yet
