@@ -26,6 +26,8 @@ down.
 Built by [Imperium Softworks](https://imperiumsoftworks.com), which builds
 communications for the moments when the normal ones fail. A 2016 study put the
 chance of an M>7.3 earthquake affecting Istanbul within 30 years at about 47%
+when time dependence and stress transfer are included, and 35% on a
+time-independent model
 ([Murru et al., 2016](https://pubs.usgs.gov/publication/70174292)). This plugin
 is part of our work to tie search and rescue teams, medical staff and
 coordinators together when that happens. See also our
